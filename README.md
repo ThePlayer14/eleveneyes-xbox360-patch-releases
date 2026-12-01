@@ -25,8 +25,8 @@ If you're looking to pick up the Original Story segment, continue at `SC045`.
 
 # Remarks
 * Originally, the UI for the game couldn't be localized. All UI interface BMP files, including the character atlas (`011.bmp`) are stored within the `system.dat` file, which is an LNK4 archive.
-~~Only an unpacker named [exlnk4](https://github.com/hiroshil/asmodean-tools/tree/main/exlnk4) is known to exist, but not a packer for this format.~~ 
-This is no longer the case since there's a [Python tool](https://github.com/ThePlayer14/LNK4tool_aio) that can handle both extraction and packing.  
+~~Only an unpacker named [exlnk4](https://github.com/hiroshil/asmodean-tools/tree/main/exlnk4) was known to exist, but not a packer for this format.~~ 
+This is no longer the case since there's a [Python tool](https://github.com/ThePlayer14/LNK4tool_aio) that can handle both extraction and packing. For GUI option, you can also use [ArchiveManager](https://github.com/ThePlayer14/ArchiveManager-mod) to edit the LNK4 archives.  
 If you're looking for the menu guide as a reference, here it is: [Menu guide](https://github.com/ThePlayer14/eleveneyes-xbox360-patch-releases/blob/main/GUIDE.md)
 * It is possible to splice in characters into the atlas file (`011.png`). However you need to test if your insertions are showing up correctly, and also, if you splice in new characters in the atlas file, make sure to add them into the charset file you're using.
 * It's also possible to create atlases using charset files via [mgsfontgen-dx_py](https://github.com/ThePlayer14/mgsfontgen_dx-python) with specific settings (64 columns, font size 28, MS PGothic), however, your mileage may wary with other fonts / settings.
