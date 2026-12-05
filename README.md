@@ -21,7 +21,7 @@ The original WMV files need to be hardsubbed with the relevant Substation subtit
 # Picking up the project
 If you'd like to pick up the project, grab the script archive, which has the raw, untranslated and text-converted sources for all the scripts that were in the original SCR files.
 
-If you're looking to pick up the Original Story segment, continue at `SC045`.
+If you're looking to pick up the Original Story segment, continue at `SC061`.
 
 # Remarks
 * Originally, the UI for the game couldn't be localized. All UI interface BMP files, including the character atlas (`011.bmp`) are stored within the `system.dat` file, which is an LNK4 archive.
